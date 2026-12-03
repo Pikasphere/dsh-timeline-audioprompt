@@ -96,7 +96,7 @@ copies of the audio tracks behind
 - last-task: [Bilibili BV1QC3G6DEKX](https://www.bilibili.com/video/BV1QC3G6DEKX) ("雨爱" 新宿决战版)
 - failure: [Bilibili BV16XdHYGExU](https://www.bilibili.com/video/BV16XdHYGExU) (《关羽之歌》)
 
-The raw m4a streams fetched from the public API are kept under
+The raw AAC streams fetched from the public API are kept as mp3 files under
 `sounds/originals/`. Both files were loudness-normalized to -16 LUFS with
 ffmpeg. `tools/fetch-bilibili-audio.py` (stdlib only, ffmpeg for the convert)
 re-downloads either track:

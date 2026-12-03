@@ -1,0 +1,9 @@
+- insert:
+    - id: timeline-audioprompt
+      name: '@local/dsh-timeline-audioprompt'
+      config:
+        minTasks: 3
+        failureStatuses:
+          - blocked
+        lastTaskSound: './sounds/last-task.mp3'
+        failureSound: './sounds/failure.mp3'

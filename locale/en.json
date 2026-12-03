@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Timeline audio prompts",
+    "description": "Plays a sound in the browser page when the last task of a task tree with at least three tasks starts, and another when every unfinished task is blocked, so the plan cannot move without you. The Host decides each cue and serves the audio; the page plays it with Web Audio and shows a small player in the frame overlay to pause, resume, or stop it. Open the Web page and click once to unlock playback."
+  }
+}

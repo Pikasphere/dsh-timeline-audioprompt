@@ -1,0 +1,39 @@
+{
+  "name": "@local/dsh-timeline-audioprompt",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Plays sound cues in the browser when a Timeline task tree reaches its last task or every unfinished task is blocked.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "logic.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "sounds",
+    "icon.svg",
+    "README.md",
+    "tools"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pikasphere/dsh-timeline-audioprompt.git"
+  }
+}
